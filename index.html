@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vetclinic</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+    <h1>Vetclinic - Registro de pacientes</h1>
+
+    <section class="formulario">
+
+        <form id="formMascotas">
+
+            <p>Acá podras registrar las mascotas de nuevo ingreso en la veterinaria</p>
+
+            <label> Nombre de la mascota
+                <input type="text" id="nombre" placeholder="Ej: Mimi" required>
+            </label>
+
+            <label for="tipo"> Tipo
+                <select id="tipo">
+                    <option value="">Selecciona</option>
+                    <option value="Gato">Gato</option>
+                    <option value="Perro">Perro</option>
+                </select>
+            </label>
+
+            <label> Edad de la Mascota
+                <input type="number" id="edad" placeholder="Edad" required>
+            </label>
+
+            <label> Dueño
+                <input type="text" id="dueno" placeholder="Nombre del dueño" required>
+            </label>
+
+            <label> Color de el animal
+                <input type="text" id="color" placeholder="Color" required>
+            </label>
+
+            <button type="submit"> Registrar Mascota</button>
+
+        </form>
+
+    </section>
+
+    <section class="lista">
+
+        <h2>Pacientes Registrados</h2>
+
+        <div id="listaMascotas"></div>
+
+    </section>
+
+    <script src="js/registro.js"></script>
+
+
+</body>
+</html>

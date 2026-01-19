@@ -1,0 +1,115 @@
+body {
+    background-color: #05003c;
+    padding: 30px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #ffffff;
+}
+
+h2 {
+    text-align: center;
+    margin: 20px 0;
+    color: #ffffff;
+}
+
+
+.formulario {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 40px;
+}
+
+
+form {
+    background: white;
+    padding: 25px 30px;
+    width: 350px;
+    border-radius: 12px;
+    box-shadow: 0px 10px 20px rgba(0,0,0,0.1);
+}
+
+
+form p {
+    text-align: center;
+    margin-bottom: 15px;
+    color: #555;
+}
+
+
+label {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 12px;
+    font-size: 14px;
+    font-weight: bold;
+    color: #2c3e50;
+}
+
+
+input, select {
+    margin-top: 5px;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    outline: none;
+    font-size: 14px;
+}
+
+
+input:focus, select:focus {
+    border-color: #4CAF50;
+}
+
+
+button {
+    margin-top: 15px;
+    padding: 12px;
+    width: 100%;
+    background-color: #75dfff;
+    color: rgb(42, 30, 92);
+    border: none;
+    border-radius: 8px;
+    font-size: 15px;
+}
+
+
+
+
+.lista {
+    max-width: 900px;
+    margin: auto;
+}
+
+
+.mascota {
+    background: rgb(255, 255, 255);
+    padding: 15px 20px;
+    margin-bottom: 15px;
+    border-radius: 10px;
+    box-shadow: 0px 5px 10px rgba(0,0,0,0.1);
+    position: relative;
+}
+
+
+
+.mascota p {
+    margin-bottom: 5px;
+    font-size: 14px;
+    color: #333;
+
+}
+
+/* BOTON ELIMINAR */
+.mascota button {
+    background-color: #e74c3c;
+    margin-top: 10px;
+}
+
+.mascota button:hover {
+    background-color: #c0392b;
+}
+
